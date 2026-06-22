@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas com Controle de Botão</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 Gerador de Senhas</h1>
+        
+        <div class="password-display" id="passwordDisplay">
+            Clique em Gerar Senha
+        </div>
+        
+        <div class="length-control">
+            <div class="length-label">
+                <span>Tamanho da Senha:</span>
+                <span class="length-value" id="lengthValue">8</span>
+            </div>
+            <div class="length-buttons">
+                <button class="control-btn" id="decreaseBtn">➖ Diminuir</button>
+                <button class="control-btn" id="increaseBtn">➕ Aumentar</button>
+            </div>
+        </div>
+        
+        <button class="generate-btn" id="generateBtn" disabled>
+            🎲 Gerar Senha
+        </button>
+        
+        <div class="warning-message" id="warningMessage">
+            ⚠️ A senha precisa ter no mínimo 6 caracteres
+        </div>
+        
+        <div class="info">
+            💡 O botão "Gerar Senha" só fica ativo quando o tamanho for 6 ou mais
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
